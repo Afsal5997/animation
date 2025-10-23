@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+        }
+       
+        .maindiv{
+            background-color: rgb(215, 187, 153);
+            width: 100%;
+            height:710px;
+            /* background-image: linear-gradient(to top ,rgb(0, 183, 255),rgb(38, 147, 225),white); */
+            /* background-image: linear-gradient(to bottom, white,rgb(255, 213, 0),rgb(232, 142, 7),rgb(255, 89, 0)); */
+            animation: sunset 30s infinite alternate;
+           /* background-image: url(https://www.shutterstock.com/image-photo/beautiful-night-sky-stars-shining-600nw-2530957139.jpg);
+           background-repeat: no-repeat;
+            background-position: center;
+            background-size: 1600px; */
+            
+        }
+        .platform{
+            background-color: rgb(15, 131, 248);
+            width: 100%;
+            height: 25px;
+        }
+        .boat{
+            padding-top: 38%;
+            float: left;
+          animation: slideleft 30s ;
+        
+            
+        }
+       @keyframes slideleft {
+ 0%   { transform: translateX(0); }
+ 100% { transform: translateX(1300px); }
+}
+.sun{
+    display: flex;
+    justify-content: center;
+    padding-top: 350px;
+ 
+    animation: sun 30s;
+}
+@keyframes sun{
+    100%   { transform: translatey(0); }
+ 0% { transform: translatey(390px); }
+
+}
+
+    @keyframes sunset{
+   0%   {   background-image:linear-gradient(to bottom, rgb(15, 15, 15),rgb(44, 41, 30),rgb(113, 70, 6),rgb(119, 85, 10));}
+      10%   {   background-image:linear-gradient(to bottom, rgb(44, 41, 30),rgb(113, 70, 6),rgb(119, 85, 10),rgb(151, 112, 12));}
+  20%   {   background-image:linear-gradient(to bottom, rgb(65, 60, 42),rgb(100, 82, 6),rgb(130, 103, 13),rgb(159, 112, 12));}
+      30%  {  background-image: linear-gradient(to bottom, rgb(113, 70, 6),rgb(119, 85, 10),rgb(151, 112, 12),rgb(169, 145, 8));}
+  40% {  background-image: linear-gradient(to bottom, rgb(116, 70, 6),rgb(130, 85, 10),rgb(160, 112, 12),rgb(190, 145, 8));}
+      50%  {  background-image: linear-gradient(to bottom, rgb(119, 85, 10),rgb(151, 112, 12),rgb(169, 145, 8),rgb(212, 182, 14));}
+60% {  background-image: linear-gradient(to bottom, rgb(129, 85, 10),rgb(160, 112, 12),rgb(190, 145, 8),rgb(226, 182, 14));}
+      70%  {  background-image: linear-gradient(to bottom, rgb(151, 112, 12),rgb(169, 145, 8),rgb(212, 182, 14),rgb(239, 208, 34));}
+   80%  { background-image: linear-gradient(to bottom,  rgb(239, 208, 34),rgb(247, 223, 88),rgb(241, 253, 13),rgb(48, 175, 221));}
+  90%  { background-image: linear-gradient(to bottom,  rgb(247, 223, 88),rgb(241, 253, 13),rgb(48, 175, 221),rgb(0, 217, 255));}
+ 
+   100% { background-image:  linear-gradient(to bottom,rgb(241, 253, 13),rgb(48, 175, 221),rgb(0, 217, 255),white);}
+}
+
+    
+
+    </style>
+    
+</head>
+<body>
+    <section>
+    <div class="maindiv">
+    <div class="boat"><img src="./b471c6a9abaf4db3bf951e442ce694-removebg-preview.png " alt="" width="200px"></div>
+     <div class="sun"><img src="https://static.vecteezy.com/system/resources/previews/026/772/576/non_2x/sun-with-ai-generated-free-png.png" alt="" width="100px"></div>
+    </div>
+    <div class="platform"></div>
+   
+    </section>
+</body>
+</html>
